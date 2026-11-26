@@ -1,0 +1,24 @@
+# Raw / external source data
+data/raw/*
+!data/raw/.gitkeep
+
+# Large database dumps
+*.sql.gz
+*.dump
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Python utilities
+__pycache__/
+*.pyc
+
+# MySQL Workbench temp
+*.autosave
